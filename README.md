@@ -33,6 +33,10 @@ The objective is to thoroughly evaluate data quality, discover meaningful distri
 > [!NOTE]
 > This is an exploratory analytical study. The dataset's real-world provenance and temporal structure could not be independently verified. Conclusions apply strictly to the supplied dataset and validation design; results should not be interpreted as evidence of prospective real-world startup success prediction.
 
+
+> [!CAUTION]
+> **Validation caveat:** The held-out test set was also consulted during later diagnostic and model-development work. The reported test metrics should therefore be treated as exploratory results, not as a pristine final estimate of performance on unseen data. A stronger final evaluation would reserve a new untouched test set (or use a clearly defined temporal/grouped validation design if the data supports it) after all model and feature decisions are frozen.
+
 ---
 
 ## Research Objectives
